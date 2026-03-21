@@ -1,0 +1,482 @@
+{
+  "id": "0ee0ec36-f7fd-4685-b0a4-32a972516702",
+  "revision": 0,
+  "last_node_id": 13,
+  "last_link_id": 14,
+  "nodes": [
+    {
+      "id": 5,
+      "type": "PreviewAny",
+      "pos": [
+        -18.495919292728942,
+        1525.8137039430483
+      ],
+      "size": [
+        210,
+        165.12453166448108
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 7
+        }
+      ],
+      "outputs": [],
+      "title": "Best_score",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.4",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [
+        null,
+        null,
+        null
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 8,
+      "type": "PreviewAny",
+      "pos": [
+        215.0178787859989,
+        1527.3115300109853
+      ],
+      "size": [
+        210,
+        165.12453166448108
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 8
+        }
+      ],
+      "outputs": [],
+      "title": "attempts",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.4",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [
+        null,
+        null,
+        null
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 9,
+      "type": "PreviewAny",
+      "pos": [
+        -13.749090013826947,
+        1749.4434281350013
+      ],
+      "size": [
+        210,
+        165.12453166448108
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 9
+        }
+      ],
+      "outputs": [],
+      "title": "threshold_met",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.4",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [
+        null,
+        null,
+        null
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 10,
+      "type": "PreviewAny",
+      "pos": [
+        219.76464794690406,
+        1747.4391403888733
+      ],
+      "size": [
+        210,
+        165.12453166448108
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 10
+        }
+      ],
+      "outputs": [],
+      "title": "JSON",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.4",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [
+        null,
+        null,
+        null
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 1,
+      "type": "LoadImage",
+      "pos": [
+        -362.1015704773001,
+        1037.4723462319057
+      ],
+      "size": [
+        324.670096611129,
+        419.1585674491205
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            13
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "title": "Reference Face",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.4",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "uuidb9fa98dd-4ca4-4e79-b3e4-18d1e7e68f08groupId10139t1710863128942.jpg",
+        "image"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 12,
+      "type": "PreviewImage",
+      "pos": [
+        -354.8635164139427,
+        1511.678020373556
+      ],
+      "size": [
+        321.0600777447452,
+        404.4923722457536
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11
+        }
+      ],
+      "outputs": [],
+      "title": "Batch Images",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.4",
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": [],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 11,
+      "type": "LoadImagesFromDir //Inspire",
+      "pos": [
+        -718.4344322399116,
+        1513.1528864077832
+      ],
+      "size": [
+        337.7974609375,
+        194
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            11,
+            12
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-inspire-pack",
+        "ver": "1.23.0",
+        "Node name for S&R": "LoadImagesFromDir //Inspire",
+        "ttNbgOverride": {
+          "color": "#323",
+          "bgcolor": "#535",
+          "groupcolor": "#a1309b"
+        }
+      },
+      "widgets_values": [
+        "D:\\Batch",
+        0,
+        0,
+        false,
+        "None"
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 13,
+      "type": "SaveImage",
+      "pos": [
+        473.26237410369106,
+        1043.6140231562704
+      ],
+      "size": [
+        517.5128526911287,
+        861.2128121616629
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 14
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.4",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "Best_rekogniflow"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 7,
+      "type": "RekogniFlow_FaceCompareBatch",
+      "pos": [
+        -19.969689868463128,
+        1184.8001593859042
+      ],
+      "size": [
+        359.2076171875,
+        258
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image_source",
+          "type": "IMAGE",
+          "link": 13
+        },
+        {
+          "name": "image_batch",
+          "type": "IMAGE",
+          "link": 12
+        }
+      ],
+      "outputs": [
+        {
+          "name": "best_image",
+          "type": "IMAGE",
+          "links": [
+            14
+          ]
+        },
+        {
+          "name": "best_score",
+          "type": "FLOAT",
+          "links": [
+            7
+          ]
+        },
+        {
+          "name": "attempts_used",
+          "type": "INT",
+          "links": [
+            8
+          ]
+        },
+        {
+          "name": "threshold_met",
+          "type": "STRING",
+          "links": [
+            9
+          ]
+        },
+        {
+          "name": "detail_json",
+          "type": "STRING",
+          "links": [
+            10
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "Aiconomist/comfyui-rekogniflow",
+        "ver": "d4ad0f0722d4aeeee283467b8558dd08e23f264d",
+        "Node name for S&R": "RekogniFlow_FaceCompareBatch",
+        "ttNbgOverride": {
+          "color": "#323",
+          "bgcolor": "#535",
+          "groupcolor": "#a1309b"
+        }
+      },
+      "widgets_values": [
+        "",
+        "",
+        "",
+        95,
+        5,
+        95
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    }
+  ],
+  "links": [
+    [
+      7,
+      7,
+      1,
+      5,
+      0,
+      "FLOAT"
+    ],
+    [
+      8,
+      7,
+      2,
+      8,
+      0,
+      "INT"
+    ],
+    [
+      9,
+      7,
+      3,
+      9,
+      0,
+      "STRING"
+    ],
+    [
+      10,
+      7,
+      4,
+      10,
+      0,
+      "STRING"
+    ],
+    [
+      11,
+      11,
+      0,
+      12,
+      0,
+      "IMAGE"
+    ],
+    [
+      12,
+      11,
+      0,
+      7,
+      1,
+      "IMAGE"
+    ],
+    [
+      13,
+      1,
+      0,
+      7,
+      0,
+      "IMAGE"
+    ],
+    [
+      14,
+      7,
+      0,
+      13,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "workflowRendererVersion": "LG",
+    "ds": {
+      "scale": 0.8390545288824344,
+      "offset": [
+        810.0109349295417,
+        -764.343466266897
+      ]
+    },
+    "frontendVersion": "1.39.19",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

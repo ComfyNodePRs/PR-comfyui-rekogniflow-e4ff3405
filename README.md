@@ -4,6 +4,10 @@
 
 Made by [Aiconomist](https://youtube.com/@aiconomist) · [YouTube Tutorial](#) <!-- replace # with your video link -->
 
+![ComfyUI Single Workflow](assets/single_workflow.png)
+
+![ComfyUI Batch Workflow](assets/batch_workflow.png)
+
 ---
 
 ## Nodes
@@ -42,10 +46,6 @@ Score a batch of images for **technical face quality** — sharpness, brightness
 <!-- Add screenshot: JSON output showing threshold_met:true, attempts_used:1 -->
 ![Batch Compare Result](assets/example_batch_result.png)
 
-### Quality batch — best headshot automatically picked
-<!-- Add screenshot: 4 images in, 1 best image out -->
-![Quality Batch Result](assets/example_quality_result.png)
-
 ---
 
 ## Installation
@@ -72,7 +72,7 @@ AWS_ACCESS_KEY_ID     = YOUR_ACCESS_KEY_HERE
 AWS_SECRET_ACCESS_KEY = YOUR_SECRET_KEY_HERE
 AWS_DEFAULT_REGION    = eu-west-1
 ```
-
+or add credentials manually in the custom node.
 ### 4 — Restart ComfyUI
 Nodes appear under **image/face/aws**. Leave the `aws_access_key` and `aws_secret_key` fields **blank** in the nodes — credentials load automatically from `.env`.
 

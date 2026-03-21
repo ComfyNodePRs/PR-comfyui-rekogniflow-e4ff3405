@@ -151,7 +151,7 @@ def single_tensor(pil_img: Image.Image) -> torch.Tensor:
 class AWSRekognitionFaceCompare:
     """Compare one source face image against one target image."""
 
-    CATEGORY = "image/face/aws"
+    CATEGORY = "RekogniFlow"
     FUNCTION = "compare_faces"
     RETURN_TYPES = ("FLOAT", "STRING")
     RETURN_NAMES = ("similarity_score", "detail_json")
@@ -571,15 +571,15 @@ class FaceSimilarityDisplay:
 # ═══════════════════════════════════════════════════════════════════════════════
 
 NODE_CLASS_MAPPINGS = {
-    "AWSRekognitionFaceCompare": AWSRekognitionFaceCompare,
-    "RekogniFlowBatch":       RekogniFlowBatch,
-    "AWSFaceQualityBatch":       AWSFaceQualityBatch,
-    "FaceSimilarityDisplay":     FaceSimilarityDisplay,
+    "RekogniFlow_FaceCompare":       AWSRekognitionFaceCompare,
+    "RekogniFlow_FaceCompareBatch":  RekogniFlowBatch,
+    "RekogniFlow_FaceQualityBatch":  AWSFaceQualityBatch,
+    "RekogniFlow_ScoreDisplay":      FaceSimilarityDisplay,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "AWSRekognitionFaceCompare": "🔍 AWS Face Compare (single)",
-    "RekogniFlowBatch":       "🔁 AWS Face Compare (batch + retry)",
-    "AWSFaceQualityBatch":       "⭐ AWS Face Quality (batch)",
-    "FaceSimilarityDisplay":     "📊 Face Score Display",
+    "RekogniFlow_FaceCompare":      "RekogniFlow 🔍 Face Compare",
+    "RekogniFlow_FaceCompareBatch": "RekogniFlow 🔁 Face Compare (batch)",
+    "RekogniFlow_FaceQualityBatch": "RekogniFlow ⭐ Face Quality (batch)",
+    "RekogniFlow_ScoreDisplay":     "RekogniFlow 📊 Score Display",
 }
