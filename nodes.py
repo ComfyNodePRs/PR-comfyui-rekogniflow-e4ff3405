@@ -121,7 +121,7 @@ def make_client(aws_region: str, aws_access_key: str, aws_secret_key: str):
       3. Real environment variables (AWS_ACCESS_KEY_ID etc.)
       4. ~/.aws/credentials file (standard AWS CLI profile)
     """
-    region = aws_region.strip()     or os.environ.get("AWS_DEFAULT_REGION", "us-east-1")
+    region = aws_region.strip()     or os.environ.get("AWS_DEFAULT_REGION", "")
     key    = aws_access_key.strip() or os.environ.get("AWS_ACCESS_KEY_ID",     "")
     secret = aws_secret_key.strip() or os.environ.get("AWS_SECRET_ACCESS_KEY", "")
 
@@ -162,7 +162,7 @@ class AWSRekognitionFaceCompare:
             "required": {
                 "image_source":   ("IMAGE",),
                 "image_target":   ("IMAGE",),
-                "aws_region":     ("STRING", {"default": "us-east-1", "multiline": False}),
+                "aws_region":     ("STRING", {"default": "", "multiline": False}),
                 "aws_access_key": ("STRING", {"default": "",          "multiline": False}),
                 "aws_secret_key": ("STRING", {"default": "",          "multiline": False}),
             },
@@ -247,7 +247,7 @@ class RekogniFlowBatch:
             "required": {
                 "image_source":    ("IMAGE",),
                 "image_batch":     ("IMAGE",),
-                "aws_region":      ("STRING", {"default": "us-east-1", "multiline": False}),
+                "aws_region":      ("STRING", {"default": "", "multiline": False}),
                 "aws_access_key":  ("STRING", {"default": "",          "multiline": False}),
                 "aws_secret_key":  ("STRING", {"default": "",          "multiline": False}),
             },
@@ -376,7 +376,7 @@ class AWSFaceQualityBatch:
         return {
             "required": {
                 "image_batch":    ("IMAGE",),
-                "aws_region":     ("STRING", {"default": "us-east-1", "multiline": False}),
+                "aws_region":     ("STRING", {"default": "", "multiline": False}),
                 "aws_access_key": ("STRING", {"default": "",          "multiline": False}),
                 "aws_secret_key": ("STRING", {"default": "",          "multiline": False}),
             },
